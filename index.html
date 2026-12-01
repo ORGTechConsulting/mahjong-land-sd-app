@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Anti-clickjacking: GitHub Pages can't send X-Frame-Options or frame-ancestors, so the page hides
+     itself and breaks out when another site loads it inside a frame. -->
+<style id="anti-frame">html{display:none!important}</style>
+<script>
+  if (window.self === window.top) { document.getElementById('anti-frame').remove(); }
+  else { try { window.top.location = window.self.location.href; } catch (e) { /* stays hidden */ } }
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mahjong Land SD</title>
 <meta name="description" content="Mahjong Land SD app: the American Mahjong cheat sheet offline, a Joker practice drill, and class booking with Luli in San Diego.">
