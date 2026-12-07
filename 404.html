@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahjong Land San Diego</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#12784a">
+<link rel="icon" href="/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="canonical" href="https://mahjonglandsandiego.com/">
+<meta http-equiv="refresh" content="4; url=https://mahjonglandsandiego.com/">
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #fbf7ef; color: #2b2b2b; font: 16px/1.55 -apple-system, system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 30rem; padding: 2rem 1.25rem; text-align: center; }
+  img { width: 88px; height: 88px; border-radius: 20px; }
+  h1 { font-family: Georgia, serif; color: #0b5a36; font-size: 1.6rem; margin: 1rem 0 .5rem; }
+  p { margin: .5rem 0; }
+  a.btn { display: inline-block; margin-top: 1rem; padding: .75rem 1.5rem; border-radius: 999px; background: #12784a; color: #fff; text-decoration: none; font-weight: 600; }
+  .es { color: #5d5d5d; margin-top: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <img src="/icons/icon-192.png" alt="">
+  <h1>This web app has moved</h1>
+  <p>Book classes and clubs, and find the cheat sheet, on our website. Taking you there now.</p>
+  <p class="es">Esta app web se mudó. Reserva clases y clubes, y consulta la guía rápida, en nuestro sitio web.</p>
+  <a class="btn" href="https://mahjonglandsandiego.com/">Go to mahjonglandsandiego.com</a>
+</main>
+<script>
+  // Remove the old offline copy on phones that installed the web app.
+  if ('serviceWorker' in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister())).catch(() => {});
+  if (window.caches) caches.keys().then(ks => ks.forEach(k => caches.delete(k))).catch(() => {});
+</script>
+</body>
+</html>
